@@ -29,3 +29,7 @@ AI-powered Medical Report Assistant using RAG.
 ## Run
 
 streamlit run app.py
+
+## Live DEMO
+
+https://ai-medico-bot-xsx4ca5r45odognvy6vthe.streamlit.app/
